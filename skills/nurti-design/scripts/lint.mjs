@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Nurtibek lint: запускает движок проверки с теми же аргументами,
+// Nurti-design lint: запускает движок проверки с теми же аргументами,
 // затем проверяет баланс скобок в CSS (незакрытый @media молча проглатывает все правила после него).
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -10,7 +10,7 @@ const args = process.argv.slice(2);
 const r = spawnSync(process.execPath, [join(here, 'engine.mjs'), ...args], { stdio: 'inherit' });
 let status = r.status ?? 1;
 
-const skip = new Set(['node_modules', '.git', '.nurtibek', 'dist', 'build']);
+const skip = new Set(['node_modules', '.git', '.nurti-design', '.nurtibek', 'dist', 'build']);
 const files = [];
 const walk = (p) => {
   if (!existsSync(p)) return;

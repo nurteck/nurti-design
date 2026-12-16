@@ -1,8 +1,8 @@
-# nurtibek
+# nurti-design
 
 Личный плагин Нуртилека для Claude Code: набор скиллов в папке `skills/`.
 
-## Скилл nurtibek (дизайн)
+## Скилл nurti-design (дизайн)
 
 Дизайн сайты, лендинги, экраны приложений и компоненты, которые выглядят сделанными человеком, а не сгенерированными, без AI slop и без шаблонности.
 
@@ -16,11 +16,11 @@
 
 ## Команды
 
-- `/nurtibek <бриф>`: новая страница или экран
-- `/nurtibek redesign <путь>`: редизайн с сохранением содержания
-- `/nurtibek audit <путь>`: только отчёт
-- `/nurtibek polish <путь>`: финальная доводка
-- `/nurtibek animate <путь>`: движение и сцены по скроллу (GSAP, Lenis)
+- `/nurti-design <бриф>`: новая страница или экран
+- `/nurti-design redesign <путь>`: редизайн с сохранением содержания
+- `/nurti-design audit <путь>`: только отчёт
+- `/nurti-design polish <путь>`: финальная доводка
+- `/nurti-design animate <путь>`: движение и сцены по скроллу (GSAP, Lenis)
 
 ## Структура
 
@@ -29,7 +29,7 @@
   plugin.json         описание плагина
   marketplace.json    чтобы ставить плагин из этого репозитория
 skills/
-  nurtibek/           дизайн-скилл
+  nurti-design/           дизайн-скилл
     SKILL.md          принципы, ход работы, Пол, команды
     references/       мир, анатомия, ремесло, движение, правила, режим Работа, русский язык, ревью
     scripts/          lint.mjs (автопроверка), engine*.mjs (движок), roll.mjs (бросок)
@@ -50,6 +50,6 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 **Как плагин** (в Claude Code, нужен доступ к приватному репозиторию):
 
 ```
-/plugin marketplace add nurteck/nurtibek
-/plugin install nurtibek@nurtibek
+/plugin marketplace add nurteck/nurti-design
+/plugin install nurti-design@nurti-design
 ```

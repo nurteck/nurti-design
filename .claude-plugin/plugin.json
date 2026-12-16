@@ -1,7 +1,7 @@
 {
-  "name": "nurtibek",
-  "version": "0.4.0",
-  "description": "Личный набор скиллов Нуртилека. Сейчас: nurtibek — дизайн сайтов, лендингов и интерфейсов без AI slop и без шаблонности, с правилами для русского языка.",
+  "name": "nurti-design",
+  "version": "0.5.0",
+  "description": "Личный набор скиллов Нуртилека. Сейчас: nurti-design — дизайн сайтов, лендингов и интерфейсов без AI slop и без шаблонности, с правилами для русского языка.",
   "author": { "name": "Nurtilek" },
   "keywords": ["design", "landing page", "frontend", "ui", "anti-slop", "russian"]
 }

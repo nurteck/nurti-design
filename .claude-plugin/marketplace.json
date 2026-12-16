@@ -1,9 +1,9 @@
 {
-  "name": "nurtibek",
+  "name": "nurti-design",
   "owner": { "name": "Nurtilek" },
   "plugins": [
     {
-      "name": "nurtibek",
+      "name": "nurti-design",
       "source": "./",
       "description": "Личный набор скиллов: дизайн без AI slop и без шаблонности и другие."
     }
